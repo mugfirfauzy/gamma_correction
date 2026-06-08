@@ -59,6 +59,42 @@ Nilai siswa : 65
  -> Nilai hasil        : 92.07
 ```
 
+## Web GUI (Streamlit)
+
+A browser-based GUI is available via Streamlit.
+
+### Setup
+
+```bash
+pip install streamlit pandas numpy matplotlib
+```
+
+### Run
+
+```bash
+streamlit run app.py
+```
+
+Then open **http://localhost:8501** in your browser.
+
+### Features
+
+- Sidebar to adjust gamma, score range, and target grades
+- Text area to input multiple student scores at once
+- Results table with raw scores, positions, and corrected grades
+- Bar chart comparing raw vs corrected scores
+- Gamma correction curve visualization
+
+## CLI Version
+
+```bash
+python gamma_correction_grade.py
+```
+
 ## Requirements
 
 - Python 3.x
+- streamlit
+- pandas
+- numpy
+- matplotlib
